@@ -402,3 +402,12 @@ footer{position:relative;z-index:4;background:#fff8f5;font-family:var(--body)}
 .month-panel .reading .reflection-point{display:flex;align-items:baseline;gap:10px;margin:.55em 0}
 .month-panel .reading .reflection-point span{color:var(--gold);flex:none}
 .month-panel .reading h4.season-event + p.date{text-align:center;border-left:0;border-bottom:1px solid #d6b987}
+
+/* November's rare numerical alignment as an editorial focal point. */
+.month-panel .reading .portal-heading{text-align:center;margin:36px 0 18px;padding:24px 12px 20px;position:relative;background:radial-gradient(ellipse at center,rgba(239,217,180,.30),transparent 74%)}
+.portal-heading::before{content:"✧";display:block;color:var(--gold);font:400 23px/1 var(--display);margin-bottom:7px}
+.portal-heading .portal-number{font:700 clamp(46px,8.5vw,91px)/1 var(--display);color:var(--wine);letter-spacing:-.025em;font-variant-numeric:lining-nums}
+.portal-heading small{display:block;color:var(--muted);font:500 13px/1.5 var(--body);margin-top:7px}
+.month-panel .reading .portal-heading h3{border:0;padding:0;margin:15px 0 0;text-align:center;text-transform:uppercase;font:700 clamp(21px,3vw,34px)/1.12 var(--display);letter-spacing:.025em}
+@media screen and (max-width:700px){.month-panel .reading .portal-heading{margin:23px 0 15px;padding:18px 5px 14px}.portal-heading .portal-number{font-size:clamp(46px,12vw,65px)}.month-panel .reading .portal-heading h3{font-size:clamp(19px,5.5vw,25px);letter-spacing:0}}
+@media print{.portal-heading{break-inside:avoid}.portal-heading .portal-number{font-size:40pt}}
