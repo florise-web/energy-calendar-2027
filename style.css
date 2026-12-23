@@ -488,3 +488,17 @@ footer{position:relative;z-index:4;background:#fff8f5;font-family:var(--body)}
  .closing-finale .closing-head h2{font-size:clamp(26px,7.8vw,37px);line-height:1.07}
 }
 @media print{.goat-sparkles{display:none}.season-event .season-art{width:60pt;height:60pt}.closing-head{break-inside:avoid}.closing-finale .closing-head h2{font-size:25pt}.reading li.intention-callout{font-size:14pt}}
+
+/* Silk and golden light, feathered into the paper around the selected goat. */
+@media screen{
+ .trend{border:0;background:transparent;box-shadow:none}
+ .trend .goat-art::before,.inset.goat-symbol-figure::before{content:"";position:absolute;inset:-1% -4% -4%;background:url(goat-silk-and-starlight.png) center/cover no-repeat;z-index:0;pointer-events:none;opacity:.95;mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.7) 7%,#000 17%,#000 83%,rgba(0,0,0,.7) 93%,transparent 100%),linear-gradient(to bottom,transparent 0%,rgba(0,0,0,.85) 12%,#000 25%,#000 72%,rgba(0,0,0,.75) 88%,transparent 100%);-webkit-mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.7) 7%,#000 17%,#000 83%,rgba(0,0,0,.7) 93%,transparent 100%),linear-gradient(to bottom,transparent 0%,rgba(0,0,0,.85) 12%,#000 25%,#000 72%,rgba(0,0,0,.75) 88%,transparent 100%);mask-composite:intersect;-webkit-mask-composite:source-in}
+ .trend .goat-art img,.inset.goat-symbol-figure img{z-index:1;position:relative}
+ .trend .goat-sparkles{opacity:.52}
+ .inset.goat-symbol-figure{position:relative;isolation:isolate;border:0;max-width:380px;padding:8px;overflow:visible}
+ .month-panel .reading>p:first-child{border:0;box-shadow:none;background:radial-gradient(ellipse at center,#fffdf9 0%,rgba(255,253,249,.95) 55%,rgba(248,233,212,.22) 80%,transparent 100%)}
+ .month-panel .reading li.intention-callout{border:0;background:radial-gradient(ellipse at center,#f8ebd9 0%,rgba(248,235,217,.78) 65%,transparent 100%)}
+ .closing.closing-finale{border:0;box-shadow:none}
+ .closing-finale .closing-outlook{border:0;background:radial-gradient(ellipse at center,#d9af6226 0%,#d9af6215 65%,transparent 100%)}
+}
+@media screen and (max-width:700px){.trend .goat-art::before{inset:-1% -2% -2%}.trend .goat-art img{width:100%;max-width:350px;max-height:435px}.inset.goat-symbol-figure{max-width:290px}}
