@@ -226,3 +226,13 @@ footer{position:relative;z-index:4;background:#fff8f5;font-family:var(--body)}
  .month-panel .reading{padding-top:20px}
  .month-panel .reading>p:first-child{padding:16px 16px;font-size:clamp(19px,4.7vw,23px);line-height:1.43}
 }
+
+/* The month artwork continues into the reading area as a delicate silk watermark. */
+@media screen and (max-width:700px){
+ .month-panel{position:relative;isolation:isolate;background:#fffdf9;}
+ .month-panel:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:var(--month-art);background-position:center top;background-repeat:repeat-y;background-size:100% auto;opacity:.10;mask-image:linear-gradient(to bottom,#000 0,rgba(0,0,0,.8) 350px,rgba(0,0,0,.55) 760px,rgba(0,0,0,.38) 100%);-webkit-mask-image:linear-gradient(to bottom,#000 0,rgba(0,0,0,.8) 350px,rgba(0,0,0,.55) 760px,rgba(0,0,0,.38) 100%)}
+ .month-panel .reading{background:transparent}
+ .month-head{border-bottom:0}
+ .month-head:before,.month-head:after{mask-composite:intersect}
+ .month-panel .reading>p:first-child{background:rgba(255,253,249,.88)}
+}
