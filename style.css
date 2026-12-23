@@ -210,3 +210,19 @@ footer{position:relative;z-index:4;background:#fff8f5;font-family:var(--body)}
 @media print{.edge{display:none}}
 
 .author-photo img.author-portrait{object-position:center 14%}
+
+/* Mobile monthly covers: a continuous illustrated composition, not a separate banner. */
+@media screen and (max-width:700px){
+ .month-head{position:relative;display:grid;grid-template-columns:1fr;grid-template-rows:auto auto;align-content:center;justify-items:center;gap:4px;min-height:clamp(245px,70vw,335px);padding:19px clamp(28px,8vw,52px) 25px;overflow:hidden;isolation:isolate;background:radial-gradient(ellipse at center,#fff9f1 0%,#f6eadf 65%,#e9d8c7 100%);border-block:1px solid #d5b684}
+ .month-head:before,.month-head:after{content:"";position:absolute;display:block;top:0;bottom:0;height:100%;width:52%;aspect-ratio:auto;min-height:0;z-index:-1;background-image:var(--month-art);background-size:auto 100%;background-repeat:no-repeat;pointer-events:none}
+ .month-head:before{left:0;right:auto;inset:auto;top:0;bottom:0;left:0;grid-row:auto;grid-column:auto;background-position:left center;mask-image:linear-gradient(to right,#000 0%,#000 34%,rgba(0,0,0,.68) 57%,transparent 100%);-webkit-mask-image:linear-gradient(to right,#000 0%,#000 34%,rgba(0,0,0,.68) 57%,transparent 100%)}
+ .month-head:after{right:0;left:auto;background-position:right center;mask-image:linear-gradient(to left,#000 0%,#000 34%,rgba(0,0,0,.68) 57%,transparent 100%);-webkit-mask-image:linear-gradient(to left,#000 0%,#000 34%,rgba(0,0,0,.68) 57%,transparent 100%)}
+ .month-head .mini-orb{grid-column:1;grid-row:1;margin:0 0 3px;z-index:1;width:clamp(62px,17vw,80px);height:clamp(75px,20.4vw,96px);font-size:clamp(29px,8vw,38px);padding-top:8px;filter:drop-shadow(0 5px 7px #6b411f38)}
+ .month-head>div{grid-column:1;grid-row:2;z-index:1;max-width:100%;width:100%;text-align:center}
+ .month-head .eyebrow{display:block;font-size:12px;line-height:1.15;letter-spacing:.045em;text-shadow:0 1px 5px #fff8f1,0 0 12px #fff8f1}
+ .month-head h2{font-size:clamp(26px,7vw,37px);line-height:1.03;letter-spacing:-.03em;margin:9px auto 0;max-width:100%;text-wrap:balance;text-shadow:0 1px 1px #fff7ed,0 0 8px #fff7ed,0 0 15px #fff7ed}
+ .month-panel+.month-panel{margin-top:16px}
+ .month-nav{padding:9px 20px 12px}
+ .month-panel .reading{padding-top:20px}
+ .month-panel .reading>p:first-child{padding:16px 16px;font-size:clamp(19px,4.7vw,23px);line-height:1.43}
+}
