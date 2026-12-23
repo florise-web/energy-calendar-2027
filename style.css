@@ -411,3 +411,20 @@ footer{position:relative;z-index:4;background:#fff8f5;font-family:var(--body)}
 .month-panel .reading .portal-heading h3{border:0;padding:0;margin:15px 0 0;text-align:center;text-transform:uppercase;font:700 clamp(21px,3vw,34px)/1.12 var(--display);letter-spacing:.025em}
 @media screen and (max-width:700px){.month-panel .reading .portal-heading{margin:23px 0 15px;padding:18px 5px 14px}.portal-heading .portal-number{font-size:clamp(46px,12vw,65px)}.month-panel .reading .portal-heading h3{font-size:clamp(19px,5.5vw,25px);letter-spacing:0}}
 @media print{.portal-heading{break-inside:avoid}.portal-heading .portal-number{font-size:40pt}}
+
+/* A spacious closing card, with the approved original portrait and separate 2028 outlook. */
+.closing.closing-finale{max-width:900px;margin:0 auto;padding-top:clamp(34px,6vw,72px);position:relative;text-align:center}
+.closing-finale .closing-portrait{width:clamp(128px,20vw,196px);margin:0 auto 27px}
+.closing-finale .closing-portrait .portrait-ring{width:100%;margin:0 auto}
+.closing-finale h2{color:var(--wine);font:700 clamp(38px,6.6vw,68px)/1.02 var(--display);letter-spacing:-.03em;margin:12px auto 24px;text-wrap:balance}
+.closing-finale h2 span{display:block;color:var(--gold);margin-top:5px}
+.closing-finale .farewell-letter{max-width:640px;margin:auto}
+.closing-finale .farewell-letter p{margin:0 auto 20px}
+.closing-finale .closing-outlook{margin:32px auto;padding:29px clamp(14px,4vw,36px);max-width:650px;border:1px solid #d6b987;background:linear-gradient(145deg,#fffdfa,#f7eadb);position:relative}
+.closing-outlook .closing-year{display:block;color:var(--gold);font:700 clamp(24px,4vw,40px)/1.1 var(--display);margin-bottom:10px}
+.closing-finale .closing-outlook h3{border:0;padding:0;margin:0 auto 16px;font:700 clamp(24px,3.8vw,40px)/1.12 var(--display);color:var(--wine);text-wrap:balance}
+.closing-finale .closing-outlook p{margin:0}
+.closing-finale .closing-wish{font:700 clamp(28px,4.2vw,41px)/1.2 var(--display);color:var(--wine);text-wrap:balance;margin:25px auto 18px}
+.closing-finale .closing-signature{line-height:1.55;margin-bottom:26px}
+@media screen and (max-width:700px){.closing.closing-finale{padding-top:27px}.closing-finale .closing-portrait{width:136px;margin-bottom:23px}.closing-finale h2{font-size:clamp(36px,10vw,50px)}.closing-finale .closing-outlook{margin:24px auto;padding:22px 13px}.closing-finale .closing-outlook h3{font-size:25px;line-height:1.12}.closing-finale .closing-wish{font-size:29px}}
+@media print{.closing-finale{break-before:page}.closing-finale .closing-portrait{width:105pt}.closing-finale h2{font-size:28pt}.closing-finale .closing-outlook{break-inside:avoid;padding:12pt}.closing-finale .closing-outlook h3{font-size:17pt}.closing-finale .closing-wish{font-size:19pt}}
