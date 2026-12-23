@@ -428,3 +428,19 @@ footer{position:relative;z-index:4;background:#fff8f5;font-family:var(--body)}
 .closing-finale .closing-signature{line-height:1.55;margin-bottom:26px}
 @media screen and (max-width:700px){.closing.closing-finale{padding-top:27px}.closing-finale .closing-portrait{width:136px;margin-bottom:23px}.closing-finale h2{font-size:clamp(36px,10vw,50px)}.closing-finale .closing-outlook{margin:24px auto;padding:22px 13px}.closing-finale .closing-outlook h3{font-size:25px;line-height:1.12}.closing-finale .closing-wish{font-size:29px}}
 @media print{.closing-finale{break-before:page}.closing-finale .closing-portrait{width:105pt}.closing-finale h2{font-size:28pt}.closing-finale .closing-outlook{break-inside:avoid;padding:12pt}.closing-finale .closing-outlook h3{font-size:17pt}.closing-finale .closing-wish{font-size:19pt}}
+
+/* Finale inspired by Irina's gold-on-dark 2026 reference, in the 2027 burgundy palette. */
+.closing.closing-finale{isolation:isolate;overflow:hidden;color:#f8eee3;background:radial-gradient(ellipse at 50% 1%,#694044 0%,transparent 42%),radial-gradient(ellipse at 50% 95%,#6a2635 0%,transparent 47%),linear-gradient(160deg,#2c1722 0%,#1d1118 54%,#32151f 100%);margin:28px auto 42px;padding:clamp(35px,6vw,80px) clamp(24px,6vw,70px) clamp(40px,6vw,75px);border:1px solid #ba945e;box-shadow:0 12px 45px #4c1a2126}
+.closing-finale::before,.closing-finale::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(circle at 12% 12%,#eac88a 0 1px,transparent 2px),radial-gradient(circle at 80% 6%,#eac88a 0 1px,transparent 2px),radial-gradient(circle at 90% 30%,#eac88a80 0 1px,transparent 2px),radial-gradient(circle at 7% 66%,#eac88a80 0 1px,transparent 2px),radial-gradient(circle at 22% 95%,#eac88a 0 1px,transparent 2px),radial-gradient(circle at 86% 86%,#eac88a 0 1px,transparent 2px)}
+.closing-finale::after{background:radial-gradient(ellipse at 48% 0%,transparent 48%,#c9a26434 49%,transparent 50%),radial-gradient(ellipse at 48% 0%,transparent 54%,#c9a26420 55%,transparent 56%);height:260px;opacity:.6}
+.closing-finale .closing-portrait .portrait-ring{border-color:#e7c98a;box-shadow:0 0 0 2px #bc9456,0 0 0 8px #f4d79322,0 0 30px 9px #f9d38c48}
+.closing-finale h2,.closing-finale h2 span,.closing-finale .closing-wish{color:#f3d396}
+.closing-finale .reading{color:#fff3e7}
+.closing-finale .reading strong{color:#f5dc9e}
+.closing-finale .farewell-letter p{color:#fff3e7}
+.closing-finale .closing-outlook{background:linear-gradient(135deg,#d9af6220,#f6d79d0d);border-color:#c49b58;box-shadow:none}
+.closing-outlook .closing-year,.closing-finale .closing-outlook h3{color:#f2d293}
+.closing-finale .closing-signature{color:#f1ddc2}
+.closing-finale .primary{background:#e5c28a;color:#30171e;box-shadow:none}
+@media screen and (max-width:700px){.closing.closing-finale{margin:18px 12px 28px;padding:33px 16px 38px}.closing-finale .closing-outlook{padding:21px 12px}.closing-finale .closing-portrait{width:142px}.closing-finale .reading{font-size:16px;line-height:1.55}}
+@media print{.closing.closing-finale{margin:0;padding:24pt;background:#2c1722!important;border:1pt solid #ba945e;print-color-adjust:exact;-webkit-print-color-adjust:exact;box-shadow:none}.closing-finale .closing-outlook{background:transparent!important}}
