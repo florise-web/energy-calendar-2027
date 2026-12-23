@@ -160,3 +160,53 @@ footer{position:relative;z-index:4;background:#fff8f5;font-family:var(--body)}
 .month-panel .reading .editorial-date,.month-panel .reading li.event-date{font-weight:600;background:#fbefe9;border-left:3px solid #a87c2a;margin:15px 0;padding:13px 17px;color:var(--garnet-deep)}.month-panel .reading li.event-date:before{content:none}.event-date strong{font-weight:800;color:var(--wine)}
 .month-panel .reading>ul{margin:11px 0 22px;padding-left:4px}.month-panel .reading>ul li{margin-bottom:7px;line-height:1.48;padding-left:24px}.month-panel .reading>ul li:before{color:#a87c2a}
 @media(max-width:700px){.author-photo img.author-portrait{width:148px;height:148px}.editorial-highlight{padding:14px 16px}.editorial-subheading{margin-top:22px}.step-badge{min-width:29px;height:29px;font-size:17px}.month-panel .reading .numbered-step{gap:9px}}
+
+/* On narrow screens retain the complete artwork instead of cropping the decorative sides. */
+@media screen and (max-width:700px){
+ .month-head{display:grid;grid-template-columns:1fr;gap:8px;min-height:0;padding:0 20px 26px;background:linear-gradient(180deg,#f9efe6 0%,#fffaf5 100%);overflow:hidden}
+ .month-head:before{content:"";position:relative;display:block;grid-column:1;grid-row:1;width:calc(100% + 40px);aspect-ratio:3/1;min-height:0;inset:auto;z-index:0;background:var(--month-art) center/100% 100% no-repeat;align-self:start;justify-self:center;pointer-events:none}
+ .month-head .mini-orb{grid-column:1;grid-row:2;margin-top:-47px;position:relative;z-index:1;width:78px;height:93px;font-size:36px;padding-top:9px}
+ .month-head>div{grid-column:1;grid-row:3;position:relative;z-index:1;text-align:center}
+ .month-head h2{font-size:clamp(28px,6.6vw,43px);line-height:1.06;margin:8px 0 0;letter-spacing:-.025em}
+ .month-head .eyebrow{font-size:13px;letter-spacing:.045em}
+ .month-panel+.month-panel{margin-top:32px}
+ .month-panel .reading{padding-top:27px}
+ .month-panel .reading>p:first-child{padding:18px 20px;font-size:clamp(21px,5vw,25px);line-height:1.34}
+ .month-nav{padding:10px 20px}
+}
+
+/* Frosted evergreen frame and art-directed mobile cover. */
+@media screen {
+ .edge{display:block;width:clamp(40px,5vw,74px);background-image:url(frost-edge.webp);background-repeat:repeat-y;background-position:top left;background-size:100% auto;opacity:1;filter:drop-shadow(0 1px 3px #a3846940);z-index:3;pointer-events:none}
+ .edge-l{left:0;right:auto}
+ .edge-r{right:0;left:auto;transform:scaleX(-1);background-image:url(frost-edge.webp)}
+}
+@media screen and (max-width:700px){
+ .edge{width:clamp(15px,5.3vw,26px);opacity:1;filter:drop-shadow(0 1px 1px #b2997a44)}
+ .edge-l{left:0}.edge-r{right:0}
+ .topbar{padding:9px 10px 9px 12px;gap:8px;min-height:48px}
+ .hero{position:relative;display:flex;isolation:isolate;min-height:calc(100svh - 50px);height:auto;width:100%;padding:clamp(270px,48svh,440px) 25px 24px;align-items:center;justify-content:flex-end;gap:0;overflow:hidden;background:#fbefe4}
+ .hero-cover{position:absolute;inset:0;display:block;width:100%;height:100%;max-width:none;min-height:0;max-height:none;z-index:-1;overflow:hidden}
+ .hero-cover img{display:block;width:100%;height:100%;max-width:none;max-height:none;object-fit:cover;object-position:center top;aspect-ratio:auto;filter:none}
+ .hero:after{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(180deg,transparent 37%,rgba(253,245,236,.18) 49%,rgba(253,245,236,.89) 68%,#fff5eb 100%);pointer-events:none}
+ .hero-garland,.hero-ball{display:none}
+ .hero-copy{position:relative;z-index:4;display:flex;flex-direction:column;align-items:center;text-align:center;padding:0;width:100%;max-width:440px;margin:0;gap:6px;flex-shrink:0}
+ .hero-copy h1{position:static;clip-path:none;white-space:normal;width:auto;height:auto;overflow:visible;font:700 clamp(33px,9.5vw,54px)/.93 var(--display);letter-spacing:-.037em;color:#67351b;-webkit-text-stroke:.2px currentColor;text-wrap:balance;margin:0}
+ .hero-copy .hero-kicker{display:block;font:600 clamp(17px,5vw,25px)/1 var(--display);color:#9e6d39;letter-spacing:.03em;margin:0 0 6px}
+ .hero-copy .hero-subtitle{display:block;font:400 italic clamp(20px,5.5vw,28px)/1.07 var(--display);color:#804c22;margin:3px 0 8px}
+ .hero-copy .manifesto{font-size:clamp(21px,5.6vw,29px);line-height:1.04;margin:2px 0 10px;color:var(--wine)}
+ .hero-copy .primary{min-height:44px;font-size:12px;padding:10px 18px;margin:3px 0 0}
+ .welcome,.closing{padding:48px max(25px,6.6vw)}
+ .welcome .section-top h2,.calendar .section-top h2,.closing h2{font-size:clamp(34px,8.7vw,50px);line-height:1.02}
+ .intro-grid{gap:20px}.reading{font-size:17px;line-height:1.57;letter-spacing:-.012em}
+ .trend{margin:18px 24px 40px}.trend-text{padding:22px 19px}.trend h2{font-size:clamp(33px,8vw,50px)}
+ .goat-art{max-height:none;overflow:hidden}.goat-art img{height:auto;max-height:none;aspect-ratio:4/5;object-fit:cover;width:100%}
+ .month-panel .reading{padding-left:clamp(24px,6.1vw,30px);padding-right:clamp(24px,6.1vw,30px)}
+ .month-head{padding-bottom:24px}
+ .practice-note{margin-inline:25px;padding:14px 15px}
+ .ornament-grid{padding:12px 27px 30px;gap:9px}
+ .audio-practice{padding:18px 15px}.audio-practice h3{font-size:28px}.audio-practice audio{max-width:100%}
+}
+@media print{.edge{display:none}}
+
+.author-photo img.author-portrait{object-position:center 14%}
