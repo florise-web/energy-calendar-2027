@@ -369,3 +369,6 @@ footer{position:relative;z-index:4;background:#fff8f5;font-family:var(--body)}
  .trend .goat-art img{height:auto;max-height:355px;max-width:min(100%,280px)}
 }
 @media print{.reading h3.practice-title{text-align:center}}
+
+/* Editorial emphasis on named steps; supporting explanations remain regular. */
+.month-panel .reading .numbered-step>span:last-child{font-weight:700;color:var(--garnet-deep)}
