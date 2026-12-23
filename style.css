@@ -347,3 +347,25 @@ footer{position:relative;z-index:4;background:#fff8f5;font-family:var(--body)}
  .hero.hero-original{background:linear-gradient(180deg,#f3e7d9 0%,#f7ede2 80%,#fffdfa 100%);padding-bottom:22px;gap:4px}
  .hero-original .hero-cover img{mask-image:linear-gradient(to bottom,#000 0%,#000 92%,rgba(0,0,0,.8) 95%,transparent 100%);-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 92%,rgba(0,0,0,.8) 95%,transparent 100%)}
 }
+
+/* Final artwork compositing, preserving the original calendar ornaments and month arrangement. */
+@media screen{
+ .trend .goat-art img,.inset.goat-symbol-figure img{mask-image:none;-webkit-mask-image:none;mix-blend-mode:normal;object-fit:contain;object-position:center;background:transparent}
+ .trend .goat-art{background:transparent}
+ .trend-text>.eyebrow{display:block;color:var(--wine);font:700 clamp(21px,2.9vw,34px)/1.07 var(--display);letter-spacing:-.012em;text-transform:none;margin:0 0 12px}
+ .reading h3.practice-title{text-align:center;text-wrap:balance;font-weight:700;line-height:1.07;letter-spacing:-.025em}
+}
+@media screen and (min-width:701px){
+ .month-head{border-block:0}
+ .month-head:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to bottom,#fffdfa 0%,rgba(255,253,250,0) 7%,rgba(255,253,250,0) 88%,#fffdfa 100%);pointer-events:none}
+}
+@media screen and (max-width:700px){
+ .month-head{min-height:clamp(245px,70vw,335px);padding:19px clamp(28px,8vw,52px) 25px;align-content:center;gap:4px;border-block:0;background:linear-gradient(180deg,#fffdfa 0%,#f6eadf 12%,#f6eadf 84%,#fffdfa 100%)}
+ .month-head .mini-orb{width:clamp(62px,17vw,80px);height:clamp(75px,20.4vw,96px);font-size:clamp(29px,8vw,38px);padding-top:8px;margin:0 0 3px}
+ .month-head h2{font-size:clamp(26px,7vw,37px);line-height:1.03;margin:9px auto 0}
+ .month-head:before{mask-image:linear-gradient(to right,#000 0%,#000 34%,rgba(0,0,0,.68) 57%,transparent 100%),linear-gradient(to bottom,transparent 0%,#000 8%,#000 87%,transparent 100%);mask-composite:intersect;-webkit-mask-image:linear-gradient(to right,#000 0%,#000 34%,rgba(0,0,0,.68) 57%,transparent 100%),linear-gradient(to bottom,transparent 0%,#000 8%,#000 87%,transparent 100%);-webkit-mask-composite:source-in}
+ .month-head:after{mask-image:linear-gradient(to left,#000 0%,#000 34%,rgba(0,0,0,.68) 57%,transparent 100%),linear-gradient(to bottom,transparent 0%,#000 8%,#000 87%,transparent 100%);mask-composite:intersect;-webkit-mask-image:linear-gradient(to left,#000 0%,#000 34%,rgba(0,0,0,.68) 57%,transparent 100%),linear-gradient(to bottom,transparent 0%,#000 8%,#000 87%,transparent 100%);-webkit-mask-composite:source-in}
+ .trend-text>.eyebrow{font-size:clamp(22px,6.1vw,30px)}
+ .trend .goat-art img{height:auto;max-height:355px;max-width:min(100%,280px)}
+}
+@media print{.reading h3.practice-title{text-align:center}}
