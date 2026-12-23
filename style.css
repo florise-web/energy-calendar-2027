@@ -310,3 +310,28 @@ footer{position:relative;z-index:4;background:#fff8f5;font-family:var(--body)}
  .trend .goat-art img{width:auto;height:auto;max-width:min(100%,270px);max-height:340px}
  .inset.goat-symbol-figure img{max-width:100%;max-height:290px}
 }
+
+/* Irina's final editorial corrections. */
+.month-panel .reading>p:first-child{text-align:center;text-wrap:pretty;font-family:var(--display);font-weight:400;font-size:clamp(23px,2.4vw,30px);line-height:1.35;letter-spacing:-.012em}
+.jan-practice-intro{text-align:center;margin:24px auto 28px;max-width:760px;padding:0 12px}
+.jan-practice-intro p{line-height:1.52;margin-bottom:16px}
+.jan-practice-intro strong,.reading strong{font-weight:700;color:var(--garnet-deep)}
+.jan-practice-intro .jan-practice-note{font-style:italic;font-size:.88em;color:var(--muted);margin:12px auto 0}
+.direction-note{font-family:var(--body);font-size:clamp(16px,1.3vw,19px);font-weight:400;line-height:1.5;border-left:2px solid #d6b987;padding:10px 0 10px 15px;margin-top:18px!important;color:var(--ink)}
+@media screen{
+ .topbar nav a[href="#calendar"]{font:400 18px/1.1 var(--display);letter-spacing:.015em;color:var(--garnet-deep)}
+ #calendar .section-top .eyebrow{font:400 italic clamp(20px,2.7vw,32px)/1.07 var(--display);letter-spacing:0;text-transform:none;color:var(--wine)}
+}
+@media screen and (max-width:700px){
+ .topbar nav a[href="#calendar"]{font-size:15px;white-space:nowrap}
+ .month-head{min-height:clamp(210px,60vw,270px);padding-top:12px;padding-bottom:20px;align-content:center;gap:4px}
+ .month-head .mini-orb{width:clamp(52px,15vw,66px);height:clamp(63px,18vw,80px);font-size:clamp(26px,7vw,33px);padding-top:6px;margin:0 0 2px}
+ .month-head h2{font-size:clamp(25px,6.8vw,35px);margin-top:7px;line-height:1.04}
+ .month-panel .reading>p:first-child{font-family:var(--display);font-weight:400;font-size:clamp(21px,5.6vw,27px);line-height:1.28;padding:17px 15px;text-align:center;text-wrap:pretty}
+ .jan-practice-intro{padding:0 3px;margin:20px auto 24px}
+ .jan-practice-intro p{margin-bottom:13px;font-size:16px;line-height:1.55}
+ .jan-practice-intro .jan-practice-note{font-size:14px}
+ .direction-note{font-size:16px}
+ #calendar .section-top .eyebrow{font-size:clamp(20px,6vw,26px)}
+}
+@media print{.month-panel .reading>p:first-child{font-size:15pt;text-align:center}.jan-practice-intro{margin:8pt 0;text-align:center}}
