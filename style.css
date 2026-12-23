@@ -372,3 +372,26 @@ footer{position:relative;z-index:4;background:#fff8f5;font-family:var(--body)}
 
 /* Editorial emphasis on named steps; supporting explanations remain regular. */
 .month-panel .reading .numbered-step>span:last-child{font-weight:700;color:var(--garnet-deep)}
+
+/* Consistent editorial hierarchy across all twelve months. */
+.reading h3.practice-title,.reading .practice-name{text-align:center;color:var(--wine);font-weight:700;text-wrap:balance}
+.reading .two-line-practice{margin:1.3em 0 .85em}
+.reading .two-line-practice span,.reading .two-line-practice strong{display:block}
+.reading .two-line-practice strong{font-family:var(--display);font-size:clamp(21px,3.2vw,33px);line-height:1.15;letter-spacing:-.025em;margin-top:8px;color:var(--wine)}
+.reading .practice-name{font-family:var(--display);font-size:clamp(23px,3vw,32px);line-height:1.17}
+.reading .practice-prompt{margin-top:1.15em;margin-bottom:.6em}
+.reading .practice-stage{margin-top:1.45em;margin-bottom:.7em}
+.reading .stage-label{display:inline-block;vertical-align:baseline;padding:1px 9px;margin:0 3px 4px 0;border:1px solid #d6b987;border-radius:20px;background:#fbefe0;color:var(--garnet-deep);font-weight:700;white-space:nowrap;line-height:1.6}
+.reading .stage-name{font-weight:700}
+.reading .period-motto{font:400 italic clamp(20px,2.4vw,27px)/1.4 var(--display);padding:24px clamp(15px,4vw,30px);text-wrap:pretty}
+.reading .period-motto span{font-weight:700;letter-spacing:.13em}
+.reading h4.season-event{display:flex;align-items:center;justify-content:center;gap:12px;text-align:center;text-wrap:balance;font-size:clamp(23px,2.8vw,33px);font-weight:700;line-height:1.1;margin:1.5em 0 .6em}
+.season-event .season-symbol{flex:none;width:38px;height:38px;color:var(--gold)}
+.reading h4.season-event+.date{text-align:center}
+@media screen and (max-width:700px){
+ .reading .two-line-practice strong{font-size:clamp(17px,5.2vw,24px);letter-spacing:-.035em;white-space:nowrap}
+ .reading h4.season-event{font-size:clamp(19px,5.5vw,25px);gap:8px}
+ .season-event .season-symbol{width:30px;height:30px}
+ .reading .period-motto{font-size:22px;line-height:1.35;padding:19px 15px}
+}
+@media print{.reading .practice-stage,.reading .practice-prompt,.reading h4.season-event{break-after:avoid}.reading .two-line-practice strong{font-size:16pt}.reading .period-motto{font-size:14pt}.season-event .season-symbol{width:24pt;height:24pt}.reading .stage-label{border:1px solid #bca171;background:white}}
