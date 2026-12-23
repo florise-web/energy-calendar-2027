@@ -502,3 +502,39 @@ footer{position:relative;z-index:4;background:#fff8f5;font-family:var(--body)}
  .closing-finale .closing-outlook{border:0;background:radial-gradient(ellipse at center,#d9af6226 0%,#d9af6215 65%,transparent 100%)}
 }
 @media screen and (max-width:700px){.trend .goat-art::before{inset:-1% -2% -2%}.trend .goat-art img{width:100%;max-width:350px;max-height:435px}.inset.goat-symbol-figure{max-width:290px}}
+
+/* Approved final author adjustments: compact long affirmations and a misted starlit farewell. */
+.month-panel .reading .affirmation-compact{font-size:clamp(18px,1.9vw,22px);line-height:1.32;padding:8px 13px;margin:9px 0 14px}
+@media screen{
+ .closing.closing-finale{
+  background:linear-gradient(to bottom,#fffdfa 0%,rgba(255,253,250,.72) 12px,rgba(255,253,250,.25) 32px,transparent 58px),
+  radial-gradient(ellipse at 50% 5%,#694044 0%,transparent 42%),radial-gradient(ellipse at 50% 95%,#6a2635 0%,transparent 47%),
+  linear-gradient(160deg,#2c1722 0%,#1d1118 54%,#32151f 100%);
+  padding-top:clamp(78px,8vw,108px)
+ }
+ .closing-finale::before{
+  inset:53px 0 0;
+  background:
+  radial-gradient(circle at 9% 9%,#f8db9b 0 1.4px,transparent 3px),
+  radial-gradient(circle at 15% 13%,#edcb89a6 0 .8px,transparent 2.4px),
+  radial-gradient(circle at 22% 5%,#edcb89c9 0 1px,transparent 2.6px),
+  radial-gradient(circle at 29% 14%,#f8dd9e 0 1.3px,transparent 3px),
+  radial-gradient(circle at 11% 22%,#eac88a80 0 1px,transparent 2.4px),
+  radial-gradient(circle at 76% 7%,#f8dd9e 0 1.3px,transparent 3.2px),
+  radial-gradient(circle at 84% 13%,#eac88ab8 0 1px,transparent 2.6px),
+  radial-gradient(circle at 94% 19%,#f8db9b 0 1.4px,transparent 3px),
+  radial-gradient(circle at 89% 31%,#f4cb8070 0 1px,transparent 2.4px),
+  radial-gradient(circle at 6% 45%,#eac88a99 0 1px,transparent 2.2px),
+  radial-gradient(circle at 94% 55%,#eac88aa0 0 1px,transparent 2.4px),
+  radial-gradient(circle at 8% 79%,#f8db9b 0 1.3px,transparent 2.8px),
+  radial-gradient(circle at 19% 91%,#f8db9b 0 1px,transparent 2.5px),
+  radial-gradient(circle at 91% 87%,#f8db9b 0 1.3px,transparent 2.8px),
+  radial-gradient(circle at 76% 97%,#eac88a90 0 1px,transparent 2.4px);
+ }
+ .closing-finale::after{top:48px;opacity:.5}
+}
+@media screen and (max-width:700px){
+ .month-panel .reading .affirmation-compact{font-size:clamp(16.5px,4.7vw,19px);line-height:1.32;padding:8px 10px;margin:9px 0 13px}
+ .closing.closing-finale{padding-top:72px;margin-top:8px}
+}
+@media print{.month-panel .reading .affirmation-compact{font-size:12pt;line-height:1.3}}
