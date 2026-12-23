@@ -299,3 +299,14 @@ footer{position:relative;z-index:4;background:#fff8f5;font-family:var(--body)}
 /* Keep every element of the approved original visible on the phone. */
 @media screen{.author-photo .portrait-ring{background-size:195% auto;background-position:55% 28%}}
 @media screen and (max-width:700px){.hero.hero-original{z-index:4}.hero-original .hero-cover img{position:relative;z-index:1}}
+
+/* Selected illustrated goat, uncropped at its natural portrait ratio. */
+@media screen{
+ .trend .goat-art img,.inset.goat-symbol-figure img{width:auto;height:auto;max-width:100%;aspect-ratio:auto;object-fit:contain;object-position:center}
+ .trend .goat-art img{max-height:470px}
+ .inset.goat-symbol-figure img{max-height:380px;margin-inline:auto;display:block}
+}
+@media screen and (max-width:700px){
+ .trend .goat-art img{width:auto;height:auto;max-width:min(100%,270px);max-height:340px}
+ .inset.goat-symbol-figure img{max-width:100%;max-height:290px}
+}
