@@ -395,3 +395,10 @@ footer{position:relative;z-index:4;background:#fff8f5;font-family:var(--body)}
  .reading .period-motto{font-size:22px;line-height:1.35;padding:19px 15px}
 }
 @media print{.reading .practice-stage,.reading .practice-prompt,.reading h4.season-event{break-after:avoid}.reading .two-line-practice strong{font-size:16pt}.reading .period-motto{font-size:14pt}.season-event .season-symbol{width:24pt;height:24pt}.reading .stage-label{border:1px solid #bca171;background:white}}
+
+/* Align all editorial headings centrally, including mobile and print. */
+.month-panel .reading h3,.month-panel .reading h4,.welcome .reading h3,.welcome .reading h4,.trend .reading h3,.trend .reading h4,.closing .reading h3,.closing .reading h4{text-align:center;text-wrap:balance}
+.month-panel .reading p.practice-key{padding:14px 18px;border-left:2px solid #d6b987;background:linear-gradient(90deg,rgba(224,195,147,.18),transparent);margin:1.2em 0;line-height:1.5}
+.month-panel .reading .reflection-point{display:flex;align-items:baseline;gap:10px;margin:.55em 0}
+.month-panel .reading .reflection-point span{color:var(--gold);flex:none}
+.month-panel .reading h4.season-event + p.date{text-align:center;border-left:0;border-bottom:1px solid #d6b987}
