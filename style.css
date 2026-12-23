@@ -295,3 +295,7 @@ footer{position:relative;z-index:4;background:#fff8f5;font-family:var(--body)}
  .inset.goat-symbol-figure{max-width:230px}
 }
 @media print{.trend .goat-art img,.inset.goat-symbol-figure img{object-fit:contain;max-height:200pt;width:auto;aspect-ratio:auto;margin:auto}}
+
+/* Keep every element of the approved original visible on the phone. */
+@media screen{.author-photo .portrait-ring{background-size:195% auto;background-position:55% 28%}}
+@media screen and (max-width:700px){.hero.hero-original{z-index:4}.hero-original .hero-cover img{position:relative;z-index:1}}
